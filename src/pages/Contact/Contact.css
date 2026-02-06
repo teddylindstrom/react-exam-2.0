@@ -1,0 +1,87 @@
+/* Här definierar vi stilen för Contact sidan */
+.container {
+ padding: 20px;
+}
+
+/* Title */
+.title {
+ margin-bottom: 20px;
+}
+
+
+/* Contact Page */
+.contact-page {
+ display: flex;
+ justify-content: center;
+ padding-top: 40px;
+}
+
+/* Contact Card */
+.contact-card {
+ background: #111;
+ padding: 30px;
+ border-radius: 12px;
+ width: 100%;
+ max-width: 450px;
+ box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+.contact-card h1 {
+ margin-bottom: 20px;
+}
+
+.contact-card p {
+ color: #4caf50;
+ margin-bottom: 16px;
+}
+
+
+/* Form */
+.contact-form {
+ display: flex;
+ flex-direction: column;
+ gap: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+ background: #222;
+ border: none;
+ border-radius: 6px;
+ padding: 12px;
+ color: white;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+ color: #aaa;
+}
+
+.contact-form textarea {
+ min-height: 120px;
+ resize: vertical;
+}
+
+.contact-form button {
+ background: #e50914;
+ border: none;
+ border-radius: 6px;
+ padding: 12px;
+ font-weight: bold;
+ color: white;
+ cursor: pointer;
+ transition: background 0.2s ease;
+}
+
+.contact-form button:hover {
+ background: #f6121d;
+}
+
+
+/* Responsive Design */
+@media (max-width: 600px) {
+ .contact-card,
+ .about-card {
+   padding: 20px;
+ }
+}

@@ -1,0 +1,8 @@
+/* Navbar styling */
+.navbar {
+  background-color: #b80101;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  gap: 20px;
+}

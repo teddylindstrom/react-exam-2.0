@@ -1,0 +1,105 @@
+/* Här definierar vi stilen för Watchlist sidan */
+.watchlist-page {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+/* Watchlist Card */
+.watchlist-card {
+  background: #111;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+.watchlist-card h1 {
+  margin-bottom: 20px;
+}
+
+/* Form */
+.watchlist-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.watchlist-form input {
+  flex: 1;
+  padding: 12px;
+  background: #222;
+  border: none;
+  border-radius: 6px;
+  color: white;
+}
+
+.watchlist-form input::placeholder {
+  color: #aaa;
+}
+
+.watchlist-form button {
+  background: #e50914;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 16px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.watchlist-form button:hover {
+  background: #f6121d;
+}
+
+/* List */
+.watchlist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.watchlist li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1c1c1c;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.watchlist li button {
+  background: none;
+  border: none;
+  color: #e50914;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.empty {
+  color: #aaa;
+  text-align: center;
+}
+/* Stil för tittade filmer */
+.watchlist li.watched {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
+
+/* Animation för att lägga till filmer */
+.watchlist li {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

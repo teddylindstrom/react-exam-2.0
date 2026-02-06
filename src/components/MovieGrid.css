@@ -1,0 +1,6 @@
+/* Den här filen innehåller CSS-stilar för MovieGrid-komponenten. */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}

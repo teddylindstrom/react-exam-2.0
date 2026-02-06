@@ -1,0 +1,8 @@
+/* Här definierar vi stilen för Home sidan */
+.container {
+  padding: 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+}
